@@ -323,7 +323,7 @@ This is separate from browser runtime storage and does not store end-user app st
 3. Storing `wft3_profile` in localStorage may keep a large raw payload indefinitely unless cleared.
 4. Mission XP still comes from parsing wiki Lua text, but only at build time; a format
    change fails the scheduled build instead of reaching users.
-5. Existing `MEMORY.md` notes appear to have stale TTL values; current code truth is cache 7 days and node data revalidated every load.
+5. Existing `AGENTS.md` notes appear to have stale TTL values; current code truth is cache 7 days and node data revalidated every load.
 
 ## 11) Quick code map for review
 
