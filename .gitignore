@@ -3,3 +3,4 @@ warframe-breakdown.json
 testharness/
 node_modules/
 .vscode/
+.tmp/
